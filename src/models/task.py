@@ -24,3 +24,16 @@ class Task:
     id: int
     title: str
     done: bool
+
+    def to_dict(self) -> dict:
+        """
+        Convert task to dictionary for CSV serialization.
+
+        Returns:
+            Dictionary with task data
+        """
+        return {
+            "id": self.id,
+            "title": self.title,
+            "done": self.done,
+        }
